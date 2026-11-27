@@ -1,3 +1,8 @@
+## Firestone
+You can use Firestone on linux via Firestone standalone, lutris instructions:
+
+https://github.com/borisbabic/firestone-linux
+
 ## Hearthstone + HDT steps in wine
 These instructions assume a clean [wine prefix](https://wiki.winehq.org/FAQ#Wineprefixes), and will use `~/.wine.hearthstone` as the prefix in example commands. If you already have such a prefix please either clean it or use a different one.
 
